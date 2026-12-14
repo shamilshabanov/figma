@@ -1,0 +1,140 @@
+h2,
+h3,
+h4,
+h5,
+h6,
+a {
+    font-family: fredoka one;
+}
+
+a {
+    text-decoration: none;
+    color: #00000081;
+    margin-left: 100px;
+    margin-top: 40px;
+}
+
+nav {
+    display: flex;
+}
+
+.logo {
+    margin-top: 30px;
+    margin-left: 100px;
+}
+
+nav button {
+    margin-left: 100px;
+    margin-top: 30px;
+    width: 150px;
+    height: 50px;
+    border: none;
+    background-color: #eaa608;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+}
+
+.logos {
+    margin-left: 100px;
+    margin-top: 40px;
+}
+
+.section {
+    display: flex;
+}
+
+.section img {
+    margin-left: 250px;
+}
+
+.basliq {
+    margin-left: 50px;
+}
+
+.mehsullar {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.mehsullar1 p {
+    text-align: center;
+}
+
+#yag {
+    display: flex;
+}
+
+.mehbas {
+    margin-left: 40px;
+}
+
+.mehbas h4 {
+    color: rgb(238, 155, 0);
+}
+
+.pb {
+    color: rgba(128, 128, 128, 0.735);
+}
+
+.orp {
+    text-align: center;
+}
+
+.button2 {
+    width: 150px;
+    height: 50px;
+    border: none;
+    background-color: #eaa608;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+}
+
+.button3 {
+    width: 150px;
+    height: 50px;
+    border: none;
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    border: 1px solid #eaa608;
+    font-size: 20px;
+}
+
+.button4 {
+    display: flex;
+    margin-top: 100px;
+    text-align: center;
+    width: 150px;
+    height: 70px;
+    border: none;
+    background-color: #eaa608;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    margin-left: 500px;
+}
+
+.button5 {
+    width: 150px;
+    height: 50px;
+    border: none;
+    background-color: #eaa608;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    margin-left: 500px;
+    margin-top: 150px;
+}
+.elaqeler{
+    display: flex;
+}
+.unvan{
+    margin-top: 50px;
+    margin-left: 160px;
+}
+.uh1{
+    margin-left: 10px;
+}
+.uh2{
+    margin-left: 50px;
+}
+.up{
+    margin-left: 10px;
+}

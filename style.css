@@ -1,0 +1,54 @@
+.img {
+            width: 1300px;
+            height: 553px;
+            top: 59px;
+            opacity: 1;
+            margin-top: 40px;
+        }
+        p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+a,
+button {
+    font-family: fredoka one;
+}
+        a{
+            text-decoration: none;
+            color: #00000081;
+            margin-left: 100px;
+            margin-top: 40px;
+        }
+        nav{
+            display: flex;
+        }
+        .logo{
+            margin-top: 30px;
+            margin-left: 100px;
+        }
+        nav button{
+            margin-left: 100px;
+            margin-top: 30px;
+            width: 150px;
+            height: 50px;
+            border: none;
+            background-color: #eaa608;
+            color: rgb(0, 0, 0);
+            font-size: 20px;
+        }
+        .logos{
+            margin-left: 100px;
+            margin-top: 40px;
+        }
+        .section{
+            display: flex;
+        }
+        .section img{
+            margin-left: 250px;
+        }
+        .basliq{
+            margin-left: 50px;
+        }
